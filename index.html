@@ -217,7 +217,7 @@ footer a:hover{color:var(--text)}
       </div>
       <div class="body prose reveal">
         <p>I like machine learning and software development in equal measure. Most of what I build sits where the two meet: <strong>fine-tuning small language models</strong>, benchmarking them honestly, and wrapping them in <strong>services people can actually use</strong>.</p>
-        <p>I've interned as a machine learning engineer and as a software developer, built data pipelines and models at hackathons, and I keep a steady stream of personal AI projects going on the side, from writing backpropagation by hand to designing agents that know when to hand off to a human.</p>
+        <p>I've worked as a software developer on placement at Verint, building CI/CD tooling and an LLM agent that diagnoses failed builds, and interned as a machine learning engineer before that. I've also built data pipelines and models at hackathons, and I keep a steady stream of personal AI projects going on the side, from writing backpropagation by hand to designing agents that know when to hand off to a human.</p>
         <p>Away from the keyboard I climb. It's the same loop as engineering: read the problem, try a line, fall off, adjust, go again.</p>
       </div>
     </section>
@@ -324,6 +324,19 @@ footer a:hover{color:var(--text)}
       </div>
       <div class="body">
         <div class="item reveal">
+          <div class="when">Jul 2025 – Aug 2026</div>
+          <div>
+            <h3>Software Developer</h3>
+            <div class="org">Verint</div>
+            <ul>
+              <li>Built and deployed a VM-hosted service monitoring 50+ Jenkins and GitHub pipelines, polling REST APIs to detect new runs and pull build logs, with Logstash ingestion into PostgreSQL and a Power BI dashboard for automated CI/CD analytics.</li>
+              <li>Engineered an agentic Jenkins failure-analysis agent (LangGraph, Python, Azure, GitHub APIs) with regex-based log preprocessing and conditional workflows, cutting input tokens by 92.7% and cost per failure from $0.10 to under $0.01.</li>
+              <li>Built and optimised Jenkins CI/CD pipelines automating build, test and deployment across Windows and Linux, replacing manual release steps with repeatable workflows.</li>
+              <li>Migrated 163 custom actions across 23 components from VBScript to C# using an AI-assisted workflow, fixing multiple legacy bugs along the way.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="item reveal">
           <div class="when">Aug – Sep 2024</div>
           <div>
             <h3>Machine Learning Engineer Intern</h3>
@@ -379,11 +392,11 @@ footer a:hover{color:var(--text)}
         </div>
         <div>
           <h3>LLMs &amp; agents</h3>
-          <div class="chips"><span class="chip">Fine-tuning</span><span class="chip">RAG</span><span class="chip">OpenAI Agents SDK</span><span class="chip">MCP</span><span class="chip">crewAI</span><span class="chip">Evals</span></div>
+          <div class="chips"><span class="chip">Fine-tuning</span><span class="chip">RAG</span><span class="chip">OpenAI Agents SDK</span><span class="chip">MCP</span><span class="chip">crewAI</span><span class="chip">LangGraph</span><span class="chip">Evals</span></div>
         </div>
         <div>
           <h3>Backend &amp; cloud</h3>
-          <div class="chips"><span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">React</span><span class="chip">MySQL</span><span class="chip">Docker</span><span class="chip">AWS SageMaker</span><span class="chip">Git</span></div>
+          <div class="chips"><span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">React</span><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span><span class="chip">Jenkins</span><span class="chip">CI/CD</span><span class="chip">Azure</span><span class="chip">AWS SageMaker</span><span class="chip">Logstash</span><span class="chip">Power BI</span><span class="chip">Git</span></div>
         </div>
       </div>
     </section>
